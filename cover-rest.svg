@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" role="img" aria-labelledby="title desc">
+<title id="title">편히 눈을 감아</title><desc id="desc">달빛이 드는 창가와 편안히 잠든 밤의 풍경</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#172b47"/><stop offset="1" stop-color="#0a1424"/></linearGradient>
+  <linearGradient id="moon" x2="0" y2="1"><stop stop-color="#f3e3bd" stop-opacity=".9"/><stop offset="1" stop-color="#c8b487" stop-opacity=".05"/></linearGradient>
+  <linearGradient id="blanket" x2="0" y2="1"><stop stop-color="#31445f"/><stop offset="1" stop-color="#18273c"/></linearGradient>
+</defs>
+<rect width="900" height="580" fill="#0b1422"/>
+<rect x="68" y="42" width="540" height="414" rx="8" fill="url(#sky)" stroke="#566a84" stroke-opacity=".42" stroke-width="8"/>
+<path d="M338 46v405M72 250h532" stroke="#566a84" stroke-opacity=".35" stroke-width="7"/>
+<circle cx="484" cy="151" r="56" fill="url(#moon)"/><circle cx="504" cy="136" r="54" fill="#172b47"/>
+<g fill="#f1dfb9" opacity=".78"><circle cx="155" cy="119" r="2"/><circle cx="235" cy="180" r="2.5"/><circle cx="297" cy="96" r="1.5"/><circle cx="545" cy="219" r="2"/><circle cx="414" cy="222" r="1.5"/></g>
+<path d="M72 362c88-52 158-31 245 1 81 30 155 20 287-22v109H72Z" fill="#213956"/>
+<path d="M72 395c75-47 155-43 227-8 80 39 166 27 305-25v94H72Z" fill="#182b43"/>
+<path d="M0 456h900v124H0z" fill="#111d2e"/>
+<rect x="92" y="446" width="527" height="16" rx="8" fill="#64738a" opacity=".42"/>
+<path d="M642 455h184v125H642z" fill="#1d2b40"/><path d="M669 456c0-34 25-61 60-61s60 27 60 61Z" fill="#b7aa91"/><path d="M680 455c0-24 19-43 49-43s49 19 49 43Z" fill="#253752"/>
+<path d="M643 477c49-19 103-17 183 4v99H643Z" fill="url(#blanket)"/>
+<path d="M653 509c57-15 111-9 166 11" fill="none" stroke="#8190a5" stroke-opacity=".35" stroke-width="3"/>
+<path d="M817 257h7v198h-7z" fill="#c6aa78"/><path d="M788 254h66l-10 16h-46Z" fill="#c6aa78"/><path d="M798 271h47l35 166h-113Z" fill="url(#moon)" opacity=".34"/>
+<rect x="108" y="493" width="128" height="25" rx="12" fill="#273951"/><rect x="129" y="480" width="84" height="24" rx="12" fill="#364860"/>
+<g fill="#dfc28b"><circle cx="177" cy="487" r="2"/><circle cx="203" cy="489" r="1.5"/><circle cx="845" cy="429" r="2"/></g>
+</svg>
