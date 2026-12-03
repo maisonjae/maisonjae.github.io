@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+  <meta name="description" content="가을의 포크팝, 봄날의 어쿠스틱 팝, 장난스러운 겨울 노래를 모은 김현재의 작은 음악방입니다.">
+  <title>김현재의 음악방 — 좋아하는 계절을 재생해요</title>
+  <style>
+    :root{--paper:#f4f0e8;--ink:#222822;--muted:#71776d;--line:#d9d5cb;--green:#3d563f;--orange:#d17445;--pink:#d78891;--serif:Georgia,'Times New Roman',serif;--sans:'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+    a{color:inherit}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.14em}.brand-mark{width:28px;height:28px;border:1px solid var(--green);border-radius:50%;display:grid;place-items:center;color:var(--green);font:italic 17px var(--serif)}.nav{display:flex;gap:27px;font-size:12px;color:#656c62}.nav a{text-decoration:none}.nav a:hover{color:var(--orange)}.hero{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:50px;padding:72px 0 78px;min-height:480px}.eyebrow{color:var(--green);font:11px var(--serif);letter-spacing:.18em;text-transform:uppercase;display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';height:1px;width:28px;background:currentColor}.hero h1{font:clamp(42px,6.5vw,75px)/1.12 var(--serif);font-weight:400;letter-spacing:-.055em;margin:23px 0 20px}.hero h1 em{font-weight:400;color:var(--green)}.hero-copy{font-size:15px;line-height:1.95;color:#656b62;max-width:430px;margin:0}.hero-actions{display:flex;align-items:center;gap:19px;margin-top:30px}.pill{display:inline-flex;align-items:center;gap:10px;padding:13px 19px;border-radius:999px;background:var(--green);color:#fff;text-decoration:none;font-size:12px;transition:transform .2s,background .2s}.pill:hover{transform:translateY(-2px);background:#2f4632}.arrow{font-size:16px}.note{font:italic 12px var(--serif);color:#81867d}.hero-art{position:relative;min-height:330px;display:grid;place-items:center}.sun{position:absolute;width:235px;height:235px;border-radius:50%;background:#e6bd85;right:16%;top:14px;opacity:.72}.landscape{position:relative;width:min(100%,450px);height:300px;filter:drop-shadow(0 18px 24px #65503c1d)}.landscape svg{width:100%;height:100%;overflow:visible}.sticker{position:absolute;right:0;bottom:28px;background:#fffaf0;border:1px solid var(--line);padding:12px 16px;transform:rotate(5deg);box-shadow:0 8px 26px #24291b12;font:italic 12px var(--serif);color:var(--green)}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:25px}.section-head .eyebrow{margin-bottom:10px}.section-head h2{font:clamp(30px,4vw,43px)/1.15 var(--serif);font-weight:400;letter-spacing:-.04em;margin:0}.section-intro{font-size:12px;color:var(--muted);line-height:1.8;max-width:250px;margin:0}.music{padding:8px 0 91px}.tracks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.track{background:#fbf9f4;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .25s,box-shadow .25s}.track:hover{transform:translateY(-4px);box-shadow:0 15px 35px #33301c12}.cover{display:block;width:100%;aspect-ratio:1.16/1;object-fit:cover;background:#ddd}.track-content{padding:20px 20px 19px}.track-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.tag{color:var(--green);font:10px var(--serif);letter-spacing:.12em;text-transform:uppercase}.track-index{font:11px var(--serif);color:#9c9d92}.track h3{font:24px var(--serif);font-weight:400;margin:0 0 5px;letter-spacing:-.025em}.track-sub{font-size:12px;color:var(--muted);margin:0 0 17px}.player{width:100%;height:145px;border:0;border-radius:9px;display:block;background:#ebe7de}.track-foot{display:flex;justify-content:space-between;align-items:center;padding-top:12px;color:#81867d;font-size:10px}.track-foot a{text-decoration:none;border-bottom:1px solid #c8c5bc;padding-bottom:2px}.track-foot a:hover{color:var(--green)}
+    .about{border-top:1px solid var(--line);padding:37px 0 42px;display:flex;align-items:center;justify-content:space-between;gap:25px}.about-left{display:flex;align-items:center;gap:15px}.about-icon{width:39px;height:39px;border-radius:50%;background:#e6e4d8;display:grid;place-items:center;color:var(--green);font:italic 18px var(--serif)}.about h2{font:18px var(--serif);font-weight:400;margin:0 0 4px}.about p{font-size:11px;color:var(--muted);margin:0}.about-note{font:italic 13px var(--serif);color:#7b8077}.footer{border-top:1px solid var(--line);padding:17px 0 24px;display:flex;justify-content:space-between;color:#8a8d83;font-size:10px;letter-spacing:.04em}.footer a{text-decoration:none}.footer a:hover{color:var(--green)}
+    @media(max-width:800px){.hero{gap:18px;padding:54px 0 55px}.hero-art{min-height:280px}.landscape{height:260px}.sun{width:185px;height:185px}.tracks{gap:13px}.track-content{padding:16px}.track h3{font-size:21px}.player{height:135px}}
+    @media(max-width:620px){.wrap{width:min(100% - 34px,470px)}.topbar{height:63px}.nav{gap:15px;font-size:11px}.hero{grid-template-columns:1fr;padding:51px 0 41px;gap:18px;min-height:0}.hero h1{font-size:55px;margin:19px 0 14px}.hero-copy{font-size:14px}.hero-art{min-height:250px;margin-top:0}.landscape{height:240px;width:100%}.sun{right:17%;top:0;width:165px;height:165px}.sticker{right:4px;bottom:15px}.section-head{align-items:start;flex-direction:column;margin-bottom:18px}.section-intro{max-width:none}.music{padding-bottom:58px}.tracks{grid-template-columns:1fr;gap:17px}.cover{aspect-ratio:1.55/1}.track-content{padding:18px}.track h3{font-size:23px}.player{height:146px}.about{align-items:start;flex-direction:column;padding:28px 0}.footer{font-size:9px}.hero-actions{margin-top:23px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="김현재의 음악방 홈"><span class="brand-mark">ㅎ</span><span>HYUNJAE'S LISTENING ROOM</span></a>
+      <nav class="nav" aria-label="주 메뉴"><a href="#songs">좋아하는 노래</a><a href="#about">음악 취향</a></nav>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <div class="eyebrow">A LITTLE ROOM FOR MUSIC</div>
+          <h1 id="hero-title">좋아하는<br><em>계절을 재생해요.</em></h1>
+          <p class="hero-copy">선선한 바람을 타고 걷는 어쿠스틱 포크팝, 꽃망울처럼 설레는 봄의 멜로디, 눈 오는 날 웃음을 부르는 노래. 제가 만든 세 곡을 이 작은 음악방에 모아두었어요.</p>
+          <div class="hero-actions"><a class="pill" href="#songs">세 곡 들어보기 <span class="arrow">↓</span></a><span class="note">made with a song in mind</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="landscape">
+            <svg viewBox="0 0 460 310" role="img" aria-label="노을빛 언덕과 굽이치는 길">
+              <path d="M0 183C66 129 117 154 170 107c53-48 103-36 145-3 45 35 87 25 145-16v222H0Z" fill="#8b9675"/>
+              <path d="M0 221c61-45 118-20 175-63s104-26 151 9c43 32 77 20 134-14v157H0Z" fill="#5b7356"/>
+              <path d="M270 310c9-41 12-73 4-97-8-25-37-31-49-54-12-21 1-42 20-68 10-14 23-26 39-41-2 21-5 38-13 53-11 21-21 37-14 49 8 13 34 18 49 39 20 28 21 69 15 119Z" fill="#ead5b4"/>
+              <path d="M0 254c54-26 92-20 140 5 36 19 69 23 112 12-3 12-4 25-5 39H0Z" fill="#3d563f"/>
+              <g fill="#394e39"><path d="M67 190h9v48h-9z"/><path d="M53 199c-1-15 8-24 18-24s19 9 17 24c-5 8-27 8-35 0Z"/><path d="M102 205h7v36h-7z"/><path d="M91 211c-1-12 6-19 14-19s15 7 14 19c-4 6-23 6-28 0Z"/><path d="M380 155h9v53h-9z"/><path d="M365 165c-2-14 7-24 19-24s21 10 19 24c-6 9-31 9-38 0Z"/></g>
+              <g fill="#d17a4f"><circle cx="72" cy="174" r="3"/><circle cx="83" cy="180" r="2"/><circle cx="376" cy="145" r="3"/><circle cx="397" cy="151" r="2"/></g>
+              <path d="M0 267c58-26 95-16 142 2 41 16 70 14 107 4" fill="none" stroke="#b6bb92" stroke-width="2" opacity=".65"/>
+              <g fill="#f8f1e4" opacity=".72"><circle cx="316" cy="73" r="2"/><circle cx="338" cy="60" r="1.5"/><circle cx="300" cy="53" r="1.5"/></g>
+            </svg>
+          </div>
+          <div class="sticker">somewhere between<br>the seasons ✳</div>
+        </div>
+      </section>
+      <section class="music" id="songs" aria-labelledby="songs-title">
+        <div class="section-head">
+          <div><div class="eyebrow">THREE SONGS, THREE SEASONS</div><h2 id="songs-title">오늘의 작은 플레이리스트</h2></div>
+          <p class="section-intro">각 곡의 썸네일을 직접 그려 담았어요.<br>플레이어를 눌러 바로 들어보세요.</p>
+        </div>
+        <div class="tracks">
+          <article class="track">
+            <img class="cover" src="cover-autumn.svg" alt="단풍 든 언덕 사이로 이어지는 가을 길 그림">
+            <div class="track-content"><div class="track-top"><span class="tag">Folk-pop · Acoustic</span><span class="track-index">01 / 03</span></div><h3>가을 길을 따라</h3><p class="track-sub">천천히 걷고 싶은 노을빛 드라이브</p>
+              <iframe class="player" src="https://suno.com/embed/e7a3b3b1-b162-4527-aea0-e2e27fa76805" title="Suno 플레이어: 가을 길을 따라" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              <div class="track-foot"><span>김현재 · Suno</span><a href="https://suno.com/song/e7a3b3b1-b162-4527-aea0-e2e27fa76805?sh=TorVhNphL3A62gWf" target="_blank" rel="noopener">곡 페이지 ↗</a></div>
+            </div>
+          </article>
+          <article class="track">
+            <img class="cover" src="cover-spring.svg" alt="연분홍 꽃잎과 새싹이 피어나는 봄 정원 그림">
+            <div class="track-content"><div class="track-top"><span class="tag">Acoustic pop · Korean pop</span><span class="track-index">02 / 03</span></div><h3>봄꽃, 설레임</h3><p class="track-sub">한 송이 꽃처럼 마음에 피어나는 노래</p>
+              <iframe class="player" src="https://suno.com/embed/a6f3cf51-a124-4451-96b1-c361913322b2" title="Suno 플레이어: 봄꽃, 설레임" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              <div class="track-foot"><span>김현재 · Suno</span><a href="https://suno.com/song/a6f3cf51-a124-4451-96b1-c361913322b2?sh=3IixdTprfRqlW5vh" target="_blank" rel="noopener">곡 페이지 ↗</a></div>
+            </div>
+          </article>
+          <article class="track">
+            <img class="cover" src="cover-winter.svg" alt="빨간 목도리를 한 눈사람과 눈송이가 있는 겨울 그림">
+            <div class="track-content"><div class="track-top"><span class="tag">Children's pop · Playful</span><span class="track-index">03 / 03</span></div><h3>눈사람 굴려봐</h3><p class="track-sub">눈 오는 날, 동글동글 신나는 겨울 팝</p>
+              <iframe class="player" src="https://suno.com/embed/c77b54b1-5378-4452-a2bb-c7e063ff9160" title="Suno 플레이어: 눈사람 굴려봐" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              <div class="track-foot"><span>김현재 · Suno</span><a href="https://suno.com/song/c77b54b1-5378-4452-a2bb-c7e063ff9160" target="_blank" rel="noopener">곡 페이지 ↗</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="about" id="about">
+        <div class="about-left"><div class="about-icon">ㅎ</div><div><h2>계절과 멜로디를 모으는 사람</h2><p>좋아하는 장면을 노래로 남기고 있습니다.</p></div></div>
+        <div class="about-note">made with Suno · played right here</div>
+      </section>
+    </main>
+    <footer class="footer"><span>© 2026 HYUNJAE'S LISTENING ROOM</span><a href="#top">맨 위로 ↑</a></footer>
+  </div>
+</body>
+</html>
