@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f0e8">
-  <meta name="description" content="가을의 포크팝, 봄날의 어쿠스틱 팝, 장난스러운 겨울 노래를 모은 김현재의 작은 음악방입니다.">
-  <title>김현재의 음악방 — 좋아하는 계절을 재생해요</title>
+  <meta name="theme-color" content="#0c1728">
+  <meta name="description" content="가을의 어쿠스틱 포크팝, 봄의 설렘, 겨울의 유쾌함을 담은 김현재의 음악 쇼룸입니다.">
+  <title>HYUNJAE — MUSIC SHOWROOM</title>
   <style>
     :root{--paper:#f4f0e8;--ink:#222822;--muted:#71776d;--line:#d9d5cb;--green:#3d563f;--orange:#d17445;--pink:#d78891;--serif:Georgia,'Times New Roman',serif;--sans:'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
@@ -16,62 +16,73 @@
     @media(max-width:800px){.hero{gap:18px;padding:54px 0 55px}.hero-art{min-height:280px}.landscape{height:260px}.sun{width:185px;height:185px}.tracks{gap:13px}.track-content{padding:16px}.track h3{font-size:21px}.player{height:135px}}
     @media(max-width:620px){.wrap{width:min(100% - 34px,470px)}.topbar{height:63px}.nav{gap:11px;font-size:10px}.hero{grid-template-columns:1fr;padding:51px 0 41px;gap:18px;min-height:0}.hero h1{font-size:55px;margin:19px 0 14px}.hero-copy{font-size:14px}.hero-art{min-height:250px;margin-top:0}.landscape{height:240px;width:100%}.sun{right:17%;top:0;width:165px;height:165px}.sticker{right:4px;bottom:15px}.section-head{align-items:start;flex-direction:column;margin-bottom:18px}.section-intro{max-width:none}.music{padding-bottom:58px}.tracks{grid-template-columns:1fr;gap:17px}.cover{aspect-ratio:1.55/1}.track-content{padding:18px}.track h3{font-size:23px}.player{height:146px}.games{padding:52px 0 57px}.game-grid{grid-template-columns:1fr;gap:10px}.game-card{min-height:0;padding:17px}.game-icon{margin:7px 0 5px}.about{align-items:start;flex-direction:column;padding:28px 0}.footer{font-size:9px}.hero-actions{margin-top:23px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+    :root{--paper:#0c1728;--ink:#f1eee6;--muted:#a8b3c2;--line:#2b3a50;--green:#c3a66e;--orange:#d3ad73;--pink:#d9a9b4}
+    body{background:radial-gradient(ellipse at 80% 8%,#1a2a43 0,transparent 34%),var(--paper);color:var(--ink)}
+    .nav{color:#b4becc}.nav a:hover,.games-link:hover{color:#e0c58f}.hero-copy,.section-intro,.game-card p{color:#aeb8c6}
+    .pill{color:#111c2d}.pill:hover{background:#d5bb89}.note,.track-index,.track-foot,.about-note{color:#a1acbb}
+    .sun{background:#b9935e;opacity:.55}.landscape{filter:drop-shadow(0 20px 28px #02091580)}
+    .sticker{background:#ece4d5;color:#18263a;border-color:#c4a772;box-shadow:0 10px 28px #02091555}
+    .track{background:linear-gradient(155deg,#17263d,#111e31);border-color:#304059}.track:hover{box-shadow:0 17px 40px #02091565}
+    .player{background:#111b2d}.track-foot a{border-color:#58677c}.game-card{background:linear-gradient(145deg,#17263d,#111e31);border-color:#304059}
+    .game-num{color:#d4b77d}.games-link{color:#d4b77d;border-color:#59667a}
+    .about-icon{background:#1c2b42;color:#d4b77d}.about h2{color:#f0ece3}.about p{color:#a8b3c2}
+    .footer{color:#8f9bad}
   </style>
 </head>
 <body>
   <div class="wrap">
     <header class="topbar">
-      <a class="brand" href="#top" aria-label="김현재의 음악방 홈"><span class="brand-mark">ㅎ</span><span>HYUNJAE'S LISTENING ROOM</span></a>
-      <nav class="nav" aria-label="주 메뉴"><a href="#songs">좋아하는 노래</a><a href="#games">미니게임</a><a href="#about">음악 취향</a></nav>
+      <a class="brand" href="#top" aria-label="김현재의 음악 쇼룸 홈"><span class="brand-mark">ㅎ</span><span>HYUNJAE · MUSIC SHOWROOM</span></a>
+      <nav class="nav" aria-label="주 메뉴"><a href="#songs">TRACKS</a><a href="#games">ARCADE</a><a href="#about">ABOUT</a></nav>
     </header>
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-text">
-          <div class="eyebrow">A LITTLE ROOM FOR MUSIC</div>
-          <h1 id="hero-title">좋아하는<br><em>계절을 재생해요.</em></h1>
-          <p class="hero-copy">선선한 바람을 타고 걷는 어쿠스틱 포크팝, 꽃망울처럼 설레는 봄의 멜로디, 눈 오는 날 웃음을 부르는 노래. 제가 만든 세 곡을 이 작은 음악방에 모아두었어요.</p>
-          <div class="hero-actions"><a class="pill" href="#songs">세 곡 들어보기 <span class="arrow">↓</span></a><span class="note">made with a song in mind</span></div>
+          <div class="eyebrow">THE SOUND OF MY SEASONS</div>
+          <h1 id="hero-title">취향으로 고른<br><em>세 계절의 사운드.</em></h1>
+          <p class="hero-copy">가을의 어쿠스틱 포크팝, 봄의 산뜻한 설렘, 겨울의 유쾌한 리듬. 세 계절의 인상을 한 화면에 큐레이션했습니다.</p>
+          <div class="hero-actions"><a class="pill" href="#songs">세 곡 감상하기 <span class="arrow">↓</span></a><span class="note">CURATED BY HYUNJAE</span></div>
         </div>
         <div class="hero-art" aria-hidden="true">
           <div class="sun"></div>
           <div class="landscape">
             <svg viewBox="0 0 460 310" role="img" aria-label="노을빛 언덕과 굽이치는 길">
-              <path d="M0 183C66 129 117 154 170 107c53-48 103-36 145-3 45 35 87 25 145-16v222H0Z" fill="#8b9675"/>
-              <path d="M0 221c61-45 118-20 175-63s104-26 151 9c43 32 77 20 134-14v157H0Z" fill="#5b7356"/>
+              <path d="M0 183C66 129 117 154 170 107c53-48 103-36 145-3 45 35 87 25 145-16v222H0Z" fill="#3a4e6a"/>
+              <path d="M0 221c61-45 118-20 175-63s104-26 151 9c43 32 77 20 134-14v157H0Z" fill="#243754"/>
               <path d="M270 310c9-41 12-73 4-97-8-25-37-31-49-54-12-21 1-42 20-68 10-14 23-26 39-41-2 21-5 38-13 53-11 21-21 37-14 49 8 13 34 18 49 39 20 28 21 69 15 119Z" fill="#ead5b4"/>
-              <path d="M0 254c54-26 92-20 140 5 36 19 69 23 112 12-3 12-4 25-5 39H0Z" fill="#3d563f"/>
-              <g fill="#394e39"><path d="M67 190h9v48h-9z"/><path d="M53 199c-1-15 8-24 18-24s19 9 17 24c-5 8-27 8-35 0Z"/><path d="M102 205h7v36h-7z"/><path d="M91 211c-1-12 6-19 14-19s15 7 14 19c-4 6-23 6-28 0Z"/><path d="M380 155h9v53h-9z"/><path d="M365 165c-2-14 7-24 19-24s21 10 19 24c-6 9-31 9-38 0Z"/></g>
-              <g fill="#d17a4f"><circle cx="72" cy="174" r="3"/><circle cx="83" cy="180" r="2"/><circle cx="376" cy="145" r="3"/><circle cx="397" cy="151" r="2"/></g>
-              <path d="M0 267c58-26 95-16 142 2 41 16 70 14 107 4" fill="none" stroke="#b6bb92" stroke-width="2" opacity=".65"/>
+              <path d="M0 254c54-26 92-20 140 5 36 19 69 23 112 12-3 12-4 25-5 39H0Z" fill="#12213a"/>
+              <g fill="#15243a"><path d="M67 190h9v48h-9z"/><path d="M53 199c-1-15 8-24 18-24s19 9 17 24c-5 8-27 8-35 0Z"/><path d="M102 205h7v36h-7z"/><path d="M91 211c-1-12 6-19 14-19s15 7 14 19c-4 6-23 6-28 0Z"/><path d="M380 155h9v53h-9z"/><path d="M365 165c-2-14 7-24 19-24s21 10 19 24c-6 9-31 9-38 0Z"/></g>
+              <g fill="#c3a66e"><circle cx="72" cy="174" r="3"/><circle cx="83" cy="180" r="2"/><circle cx="376" cy="145" r="3"/><circle cx="397" cy="151" r="2"/></g>
+              <path d="M0 267c58-26 95-16 142 2 41 16 70 14 107 4" fill="none" stroke="#8090a7" stroke-width="2" opacity=".65"/>
               <g fill="#f8f1e4" opacity=".72"><circle cx="316" cy="73" r="2"/><circle cx="338" cy="60" r="1.5"/><circle cx="300" cy="53" r="1.5"/></g>
             </svg>
           </div>
-          <div class="sticker">somewhere between<br>the seasons ✳</div>
+          <div class="sticker">A LISTENING<br>SHOWROOM · VOL. 01</div>
         </div>
       </section>
       <section class="music" id="songs" aria-labelledby="songs-title">
         <div class="section-head">
-          <div><div class="eyebrow">THREE SONGS, THREE SEASONS</div><h2 id="songs-title">오늘의 작은 플레이리스트</h2></div>
-          <p class="section-intro">각 곡의 썸네일을 직접 그려 담았어요.<br>플레이어를 눌러 바로 들어보세요.</p>
+          <div><div class="eyebrow">SELECTED TRACKS · 01—03</div><h2 id="songs-title">계절의 장면, 세 개의 트랙</h2></div>
+          <p class="section-intro">각 트랙의 아트워크와 Suno 플레이어를 담았습니다.<br>이곳에서 바로 감상해 보세요.</p>
         </div>
         <div class="tracks">
           <article class="track">
             <img class="cover" src="cover-autumn.svg" alt="단풍 든 언덕 사이로 이어지는 가을 길 그림">
-            <div class="track-content"><div class="track-top"><span class="tag">Folk-pop · Acoustic</span><span class="track-index">01 / 03</span></div><h3>가을 길을 따라</h3><p class="track-sub">천천히 걷고 싶은 노을빛 드라이브</p>
+            <div class="track-content"><div class="track-top"><span class="tag">Folk-pop · Acoustic</span><span class="track-index">01 / 03</span></div><h3>가을 길을 따라</h3><p class="track-sub">가을빛이 길게 머무는 어쿠스틱 포크팝</p>
               <iframe class="player" src="https://suno.com/embed/e7a3b3b1-b162-4527-aea0-e2e27fa76805" title="Suno 플레이어: 가을 길을 따라" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
               <div class="track-foot"><span>김현재 · Suno</span><a href="https://suno.com/song/e7a3b3b1-b162-4527-aea0-e2e27fa76805?sh=TorVhNphL3A62gWf" target="_blank" rel="noopener">곡 페이지 ↗</a></div>
             </div>
           </article>
           <article class="track">
             <img class="cover" src="cover-spring.svg" alt="연분홍 꽃잎과 새싹이 피어나는 봄 정원 그림">
-            <div class="track-content"><div class="track-top"><span class="tag">Acoustic pop · Korean pop</span><span class="track-index">02 / 03</span></div><h3>봄꽃, 설레임</h3><p class="track-sub">한 송이 꽃처럼 마음에 피어나는 노래</p>
+            <div class="track-content"><div class="track-top"><span class="tag">Acoustic pop · Korean pop</span><span class="track-index">02 / 03</span></div><h3>봄꽃, 설레임</h3><p class="track-sub">꽃이 피는 순간의 담백한 설렘</p>
               <iframe class="player" src="https://suno.com/embed/a6f3cf51-a124-4451-96b1-c361913322b2" title="Suno 플레이어: 봄꽃, 설레임" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
               <div class="track-foot"><span>김현재 · Suno</span><a href="https://suno.com/song/a6f3cf51-a124-4451-96b1-c361913322b2?sh=3IixdTprfRqlW5vh" target="_blank" rel="noopener">곡 페이지 ↗</a></div>
             </div>
           </article>
           <article class="track">
             <img class="cover" src="cover-winter.svg" alt="빨간 목도리를 한 눈사람과 눈송이가 있는 겨울 그림">
-            <div class="track-content"><div class="track-top"><span class="tag">Children's pop · Playful</span><span class="track-index">03 / 03</span></div><h3>눈사람 굴려봐</h3><p class="track-sub">눈 오는 날, 동글동글 신나는 겨울 팝</p>
+            <div class="track-content"><div class="track-top"><span class="tag">Children's pop · Playful</span><span class="track-index">03 / 03</span></div><h3>눈사람 굴려봐</h3><p class="track-sub">눈 오는 날을 위한 유쾌한 겨울 팝</p>
               <iframe class="player" src="https://suno.com/embed/c77b54b1-5378-4452-a2bb-c7e063ff9160" title="Suno 플레이어: 눈사람 굴려봐" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
               <div class="track-foot"><span>김현재 · Suno</span><a href="https://suno.com/song/c77b54b1-5378-4452-a2bb-c7e063ff9160" target="_blank" rel="noopener">곡 페이지 ↗</a></div>
             </div>
@@ -80,22 +91,22 @@
       </section>
       <section class="games" id="games" aria-labelledby="games-title">
         <div class="section-head">
-          <div><div class="eyebrow">A SMALL BREAK BETWEEN SONGS</div><h2 id="games-title">만들어 둔 미니게임</h2></div>
-          <p class="section-intro">음악 사이 잠깐 쉬어갈 수 있는<br>간단한 게임 세 가지예요.</p>
+          <div><div class="eyebrow">INTERLUDE · 03 MINI GAMES</div><h2 id="games-title">음악 사이의 작은 인터루드</h2></div>
+          <p class="section-intro">잠시 청취를 멈추고 가볍게 즐기는<br>세 가지 미니게임입니다.</p>
         </div>
         <div class="game-grid">
-          <article class="game-card"><span class="game-num">GAME 01</span><span class="game-icon" aria-hidden="true">✊</span><h3>가위바위보</h3><p>컴퓨터와 한 판 대결하고, 승패를 확인해요.</p></article>
-          <article class="game-card"><span class="game-num">GAME 02</span><span class="game-icon" aria-hidden="true">🔢</span><h3>숫자 맞히기</h3><p>1부터 100 사이의 숫자를 힌트를 따라 맞혀요.</p></article>
-          <article class="game-card"><span class="game-num">GAME 03</span><span class="game-icon" aria-hidden="true">⚡</span><h3>반응속도 테스트</h3><p>화면이 초록색으로 바뀌면 빠르게 눌러 기록을 재요.</p></article>
+          <article class="game-card"><span class="game-num">GAME 01</span><span class="game-icon" aria-hidden="true">✊</span><h3>가위바위보</h3><p>세 가지 수를 주고받으며 한 판의 승부를 즐겨보세요.</p></article>
+          <article class="game-card"><span class="game-num">GAME 02</span><span class="game-icon" aria-hidden="true">🔢</span><h3>숫자 맞히기</h3><p>크고 작다는 힌트를 따라 정답에 가까워집니다.</p></article>
+          <article class="game-card"><span class="game-num">GAME 03</span><span class="game-icon" aria-hidden="true">⚡</span><h3>반응속도 테스트</h3><p>신호가 켜지는 순간을 포착해 오늘의 기록을 남겨보세요.</p></article>
         </div>
-        <a class="games-link" href="https://github.com/maisonjae/game" target="_blank" rel="noopener">게임 저장소 보기 <span aria-hidden="true">↗</span></a>
+        <a class="games-link" href="https://github.com/maisonjae/game" target="_blank" rel="noopener">미니게임 컬렉션 보기 <span aria-hidden="true">↗</span></a>
       </section>
       <section class="about" id="about">
-        <div class="about-left"><div class="about-icon">ㅎ</div><div><h2>계절과 멜로디를 모으는 사람</h2><p>좋아하는 장면을 노래로 남기고 있습니다.</p></div></div>
-        <div class="about-note">made with Suno · played right here</div>
+        <div class="about-left"><div class="about-icon">ㅎ</div><div><h2>취향을 선곡하고 장면을 모읍니다</h2><p>음악과 인터랙션으로 계절의 순간을 기록합니다.</p></div></div>
+        <div class="about-note">SELECTED BY HYUNJAE · 2026</div>
       </section>
     </main>
-    <footer class="footer"><span>© 2026 HYUNJAE'S LISTENING ROOM</span><a href="#top">맨 위로 ↑</a></footer>
+    <footer class="footer"><span>© 2026 HYUNJAE · MUSIC SHOWROOM</span><a href="#top">TOP ↑</a></footer>
   </div>
 </body>
 </html>
