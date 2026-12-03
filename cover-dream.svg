@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" role="img" aria-labelledby="title desc">
+<title id="title">꿈꾸던 어른이 되었나요</title><desc id="desc">밤의 창가에 비친 어른이 된 나와 도시의 불빛</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#172941"/><stop offset="1" stop-color="#080f1c"/></linearGradient>
+  <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#223957" stop-opacity=".6"/><stop offset="1" stop-color="#0c1728" stop-opacity=".18"/></linearGradient>
+  <linearGradient id="lamp" x2="0" y2="1"><stop stop-color="#f2d6a0" stop-opacity=".72"/><stop offset="1" stop-color="#caa36a" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="900" height="580" fill="url(#bg)"/>
+<circle cx="698" cy="100" r="2" fill="#f3dcae" opacity=".8"/><circle cx="760" cy="146" r="1.5" fill="#f3dcae" opacity=".7"/><circle cx="626" cy="183" r="1" fill="#f3dcae" opacity=".6"/>
+<path d="M0 0h570v580H0z" fill="url(#glass)" stroke="#71829a" stroke-opacity=".28" stroke-width="3"/>
+<path d="M284 0v580M0 302h570" stroke="#71829a" stroke-opacity=".25" stroke-width="3"/>
+<g fill="#243b59"><path d="M595 262h92v318h-92zM704 211h76v369h-76zM799 291h101v289H799zM543 342h60v238h-60z"/></g>
+<g fill="#d4b37c" opacity=".76"><path d="M614 291h10v17h-10zM646 291h10v17h-10zM614 326h10v17h-10zM646 326h10v17h-10zM722 241h9v16h-9zM751 241h9v16h-9zM722 276h9v16h-9zM817 321h10v18h-10zM850 321h10v18h-10zM817 358h10v18h-10z"/></g>
+<path d="M66 580V423c0-120 91-211 204-211s203 91 203 211v157Z" fill="#101c2d" opacity=".95"/>
+<path d="M112 580V431c0-91 69-161 158-161s158 70 158 161v149Z" fill="#172841"/>
+<path d="M119 433c0-86 66-152 151-152 23 0 45 5 65 15-67 10-122 69-122 143v141H119Z" fill="#31445e" opacity=".62"/>
+<path d="M186 580v-81c0-46 37-83 83-83s83 37 83 83v81Z" fill="#0c1523"/>
+<path d="M222 431c0-26 21-47 47-47s47 21 47 47-21 47-47 47-47-21-47-47Z" fill="#17253a"/>
+<path d="M0 519c107-25 186 9 266 13s174-33 281-7v55H0Z" fill="#080e18"/>
+<path d="M489 238h5v342h-5z" fill="url(#lamp)" opacity=".5"/>
+<g fill="#e4c58d"><circle cx="96" cy="459" r="2"/><circle cx="784" cy="424" r="2"/><circle cx="538" cy="486" r="1.5"/></g>
+</svg>
